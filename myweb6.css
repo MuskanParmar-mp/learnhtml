@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+header {
+ background-color: darkred;
+}
+
+.navbar .nav-logo .logo-text {
+    color: white;
+}
+
+.navbar .nav-menu .nav-link {
+    color: white;
+}
+
+ul a {
+    list-style: none;
+    text-decoration: none;
+}
+
+button{
+
+}

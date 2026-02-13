@@ -1,0 +1,30 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+}
+
+#navbar{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: space-evenly;
+    background-color:transparent;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+     background-image: url(girl.jpg); 
+}
+
+#navbar nav ul{
+    display: flex;
+    gap: 150px;
+    list-style: none;
+}
+
+#navbar nav ul li a{
+    text-decoration: none;
+     font-style: italic;
+     color: red;
+     
+}
+

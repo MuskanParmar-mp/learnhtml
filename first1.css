@@ -1,0 +1,20 @@
+#navbar nav ul{
+    display:flex;
+    justify-content:space-around;scroll-snap-type: ;
+    
+}
+#
+#navbar nav ul{
+    display:flex;
+    gap:5px;
+    list-style: none;
+}
+
+#navbar nav ul li a{
+    text-decoration: none;
+    color:white;
+    text-rendering:none ;
+}
+body{
+background-color:white;
+}

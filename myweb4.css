@@ -1,0 +1,40 @@
+*{
+    margin: 0%;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.main{
+   display: flex;
+   justify-content: center;
+   gap: 120px;
+   align-items: center;
+}
+
+
+.content button{
+    background-color: palevioletred;
+    color: aliceblue;
+    border-radius: 4px;
+    padding-left: 20px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-right: 10px;
+    
+   
+}
+
+.content{
+    line-height: 55 px;
+    font-weight: bold;
+    position: absolute;
+    left: 800px;
+    top: 200px;
+
+}
+
+.img{
+    position: absolute;
+    left: 100px;
+    top: 100px;
+}

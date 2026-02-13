@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Dancing+Script:wght@400..700&family=Forum&display=swap');
+
+:root{
+    --primary : #536942;
+    --secondary: #FFD936;
+    --white: #efefef;
+}
+
+*{
+   margin: 0; 
+   padding: 0;
+   box-sizing: border-box;
+}
+
+ body{
+    font-family: "DM Sans", sans-serif ;
+    color: var(--primary);
+ }
+ #main {
+    background-image: url(mountain.jpg);
+    min-height: 70vh;
+    background-position: bottom center;
+    background-size: cover;
+ }
+
+ a{
+    text-decoration: none;
+ }
+
+ .container {
+    max-width: 1200px;
+    padding: 16px;
+    margin: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-list a{
+    color: var(--white);
+}
+
+.btn {
+    padding: 12px 20px;
+    
+    outline: none;
+    cursor: pointer;
+    border-radius: 7px;
+}
+
+.btn-secondary{
+    border: 1px solid var(--white);
+    color: --white;
+    font-weight: bold;
+}
+
+.btn-primary {
+    border: none;
+    background: var(--secondary);
+   color: var(--primary);
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    color: var(--white);
+}
+
+.main-content .intro-heading {
+    font-size: 50px;
+}
+
+.main-content .main-heading {
+    font-size: 100px;
+    margin-top: -20px;
+}
+
+.main-content p{
+    max-width: 250px;
+    margin-bottom: 10px;
+}
+
+@media screen and (max-width: 520px) {
+    .nav-list {
+        flex-direction: column;
+        background: gray;
+        position: absolute;
+        top: 0%;
+        right: 0%;
+        width: 80%;
+        height: 100vh;
+        padding-top: 80px;
+    }
+    .nav-list li{
+        text-align: left;
+        width: 100%;
+        padding: 10px 30px;
+        border-bottom: 1px solid ;
+    }
+}
